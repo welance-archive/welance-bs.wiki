@@ -1,5 +1,5 @@
 
-Welance bootrap can have multiple grids, breakpoints and gutter widths set. They usually are set based on the design of the project, and by default, the following (responsive) parts are set up.
+Welance bootrap can have **multiple grids, breakpoints, wrappers and gutters widths** set. They usually are set based on the design of the project, and by default, the following (responsive) parts are set up.
 
 **NOTE:** You can change any of the following values by setting a **_variables.scss** similar to [this](https://github.com/welance/welance-bs/blob/master/src/sass/welanstrap/helpers/_variables.scss), but overriding the default values. (**[see file](https://github.com/welance/welance-bs/blob/master/src/sass/welanstrap/helpers/_variables.scss)**)
 
