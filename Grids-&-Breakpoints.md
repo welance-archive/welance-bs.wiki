@@ -3,6 +3,7 @@ Welance bootrap can have **multiple grids, breakpoints, wrappers and gutters wid
 
 **NOTE:** You can change any of the following values by setting a **_variables.scss** similar to [this](https://github.com/welance/welance-bs/blob/master/src/sass/welanstrap/helpers/_variables.scss), but overriding the default values. (**[see file](https://github.com/welance/welance-bs/blob/master/src/sass/welanstrap/helpers/_variables.scss)**)
 
+Welance Bootstrap uses the Guardian's [SASS MQ Library](https://github.com/sass-mq/sass-mq) to manage breakpoints.
 
 ## Grids
 ##### Can I have a 13 columns grid? Yes, you can have ANY grid!
