@@ -1,5 +1,5 @@
 ## Default Typography
-Default Typography is set into  `sass/welanstrap/base/_typography.sass`
+Default Typography is set into  `sass/welanstrap/base/_typography.sass` (**[see file](https://github.com/welance/welance-bs/blob/master/src/sass/welanstrap/base/_typography.scss)**)
 
 Following, the default values of Welance Bootstrap using [modular scale](http://www.modularscale.com/) SASS plugin, which you can change as you please by overriding them.
 
